@@ -1,0 +1,319 @@
+/* 
+--bg-dark: hsl(228 79% 2%);
+--bg: hsl(222 55% 5%);
+--bg-light: hsl(220 35% 10%);
+--text: hsl(220 100% 98%);
+--text-muted: hsl(220 35% 73%);
+--highlight: hsl(220 20% 42%);
+--border: hsl(220 26% 31%);
+--border-muted: hsl(220 37% 20%);
+--primary: hsl(220 78% 76%);
+--secondary: hsl(40 53% 60%);
+--danger: hsl(9 26% 64%);
+--warning: hsl(52 19% 57%);
+--success: hsl(146 17% 59%);
+--info: hsl(217 28% 65%); 
+*/
+
+.header{
+  display: flex;
+  width:100%;
+  height:3rem;
+  background-color: hsl(220 35% 10%);
+  box-shadow: 2px 2px 2px hsl(220 37% 20%);
+  justify-content: space-between;
+}
+.companyname{
+  color: hsl(220 100% 98%);
+  justify-content: flex-start;
+  margin-left: 2rem;
+}
+.navbar{
+  display: flex;
+  width: 34rem;
+  justify-content: space-evenly;
+  text-align: center;
+  align-content: center;
+}
+.nav{
+  color: hsl(220 100% 98%);
+  transition: 0.3s ease;
+  text-decoration: none;
+}
+.nav:hover{
+  scale: 1.8;
+  color: hsl(220 35% 73%);
+  text-decoration: none;
+}
+.companyname{
+  color: aliceblue;
+  justify-content: flex-start;
+}
+
+/* home */
+.allhome, .allabout, .alltestimonials{
+  background-color: hsl(228 79% 2%);
+}
+
+.headline{
+  color: hsl(220 100% 98%);
+  font-size: 3.8rem;
+  line-height: 0.4;
+}
+
+.subheadline{
+  color: hsl(0, 0%, 76%);
+  font-size: .8rem;
+  line-height: 2;
+}
+.cta{
+  color: hsl(220 35% 73%);
+  font-size: 2rem;
+}
+.link{
+  color: hsl(220 35% 73%);
+  text-decoration: none;
+}
+.allhero{
+  display: flex;
+  justify-content: space-evenly;
+  padding-top: 1rem;
+  margin-left: 2rem;
+}
+.heropic{
+  height: auto;
+  width: 600px;
+}
+.herotext{
+  margin-top: 2rem;
+}
+
+.about{
+  display: flex;
+  margin-left: 2rem;
+  color: hsl(220 100% 98%);
+}
+.aboutheading{
+  font-size: 2rem;
+}
+
+.box{
+  background: linear-gradient(to right, hsl(221, 30%, 12%), hsl(222 55% 5%));
+  width: 21rem;
+  height: 21rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: 0.4s ease;
+  box-shadow: 2px 2px 40px hsl(220 37% 20%);
+}
+.box:hover{
+  scale:1.04
+}
+
+.boximg {
+  margin-top: 0.5rem;
+  width: 20rem;
+  height: 20rem;
+  overflow: hidden;
+}
+
+.boximg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  overflow: hidden;
+}
+.boxtext{
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  line-height: 0.01;
+  margin-bottom: 0;
+  width: 100%;
+  margin-left: 1rem;
+  color: hsl(220 100% 98%);
+}
+
+.allshop, .allcustom{
+  background-color: hsl(228 79% 2%);
+}
+.clothname{
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.shopintro{
+  font-size: 3rem;
+  text-align: center;
+  color: hsl(220 100% 98%);
+}
+
+.shoprow1{
+  justify-content: space-evenly;
+  display: flex;
+  margin-top: 4rem;
+}
+.footer{
+  display: flex;
+  justify-content: space-around;
+}
+.footcon1{
+  color: hsl(220 100% 98%);
+}
+.form{
+  display: flex;
+  justify-content: space-between;
+  margin-right: 2rem;
+}
+.customheading{
+  font-size: 4rem;
+  color: hsl(220 100% 98%);
+}
+.formrow{
+  display: flex;
+  justify-content: space-around;
+  margin-top: 4rem;
+}
+.entering{
+  width: 16rem;
+  height: 3rem;
+  border-radius: 12px;
+  color: hsl(220 100% 98%);
+  background: linear-gradient(to right, hsl(221, 30%, 12%), hsl(222 55% 5%));
+  padding-left: 2rem;
+  font-size: 1.2rem;
+  box-shadow: 2px 2px 40px hsl(220 37% 20%);
+}
+.formimg{
+  width: 30rem;
+  height: 40rem;
+  margin-left: 4rem;
+  margin-top: 14px;
+}
+.submit{
+  width: 16rem;
+  height: 3rem;
+  border-radius: 12px;
+  color: hsl(220 100% 98%);
+  background: linear-gradient(to right, hsl(221, 30%, 12%), hsl(222 55% 5%));
+  font-size: 1.2rem;
+  box-shadow: 2px 2px 40px hsl(220 37% 20%);
+  transition: 0.2s ease;
+  border: none;
+}
+.submit:hover{
+  background: linear-gradient(to right, hsl(221, 31%, 35%), hsl(223, 56%, 30%));
+  box-shadow: 2px 2px 40px hsl(220 37% 20%);
+}
+
+#testimonialsheading{
+  display: flex;
+  justify-content: center;
+  color: hsl(220 100% 98%);
+  font-size: 3rem;
+  line-height: 2rem;
+}
+
+#testimonialsmini{
+  display: flex;
+  justify-content: center;
+  color: hsl(220 100% 98%);
+  line-height: 1rem;
+}
+
+.testimonialmainbox{
+  height: 350px;
+  width:550px;
+  background: linear-gradient(to right, hsl(222, 31%, 25%), hsl(223, 54%, 19%));
+  box-shadow: 2px 2px 40px hsl(220, 32%, 29%);
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 2rem;
+  transition: 0.3s ease;
+}
+.testimonialmainbox:hover{
+  scale: 1.05;
+}
+
+#testimonialmainimg{
+  height: 210px;
+  width: 210px;
+  overflow: hidden;
+}
+#testimonialmainimg img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block;
+}
+
+#testimonialmainboxquote{
+  color: aliceblue;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+}
+
+#testimonialmainboxname{
+  color: #ffffff;
+  text-align: center;
+  line-height: 0.4;
+  margin: 0;
+  padding: 0;
+}
+
+.testimonialminibox{
+  
+  display: flex;
+  flex-direction: column;
+}
+
+#testimonialminiboxquote, #testimonialminiboxname{
+  color: #ffffff;
+  text-align: left;
+}
+
+#testimonialminiboxname{
+  line-height: 0.5;
+}
+
+.review{
+  display: flex;
+  justify-content: space-around;
+  margin-top: 2rem;
+}
+
+#maskotpic{
+  height: 200px;
+  width: 200px;
+  overflow: hidden;
+}
+
+#maskotpic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block;
+}
+
+.testimonialminiboxandpic{
+  display: flex;
+  height: 200px;
+  width:500px;
+  background: linear-gradient(to right, hsl(222, 31%, 25%), hsl(223, 54%, 19%));
+  box-shadow: 2px 2px 40px hsl(220 37% 20%);
+  border-radius: 1rem;
+  padding: 0 2rem;
+  padding-top: 1rem;
+  justify-content: space-around;
+  transition: 0.3s ease;
+}
+.testimonialminiboxandpic:hover{
+  scale: 1.05;
+}
